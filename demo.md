@@ -6,3 +6,4 @@ Amit !!!
 
 This toothbrush is totally safe for all as well as for wildlife!!!
 
+Instuctions!!
